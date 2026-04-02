@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bungee&family=Gelasio:ital,wght@0,400..700;1,400..700&family=Lora:ital,wght@0,400..700;1,400..700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Oswald:wght@200..700&family=Poly:ital@0;1&family=Story+Script&family=Zen+Dots&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+    <title>Conversor de Moedas</title>
+</head>
+
+<body>
+
+    <header>
+        <h1>Conversor de Moedas</h1>
+    </header>
+
+    <main>
+        <label for="from-currency">
+            Converter <b>de</b>
+        </label>
+        <select id="from-currency" name="from-currency" class="currency-select">
+            <option value="real">R$ - Real Brasileiro</option>
+        </select>
+
+        <label for="to-currency">
+            Converter <b>para</b>
+        </label>
+        <select id="to-currency" name="to-currency" class="currency-select">
+            <option value="dolar">US$ - Dólar Americano</option>
+            <option value="euro">€ - Euro</option>
+        </select>
+
+        <label for="input-currency">
+            Valor
+        </label>
+        <input id="input-currency"
+            type="number"
+            class="input-currency"
+            placeholder="0.00"
+            min="0"
+            step="0.01"
+        >
+
+        <button class="convert-button">Converter</button>
+
+        <section>
+            <div class="currency-box">
+                <img src="./assets/real.png" alt="logo-real">
+                <p class="currency">Real</p>
+                <p class="currency-value-to-convert">R$ 0,00</p>
+            </div>
+
+            <img class="arrow-img" src="./assets/arrow.png" alt="seta-logo">
+
+            <div class="currency-box">
+                <img class="currency-img" src="./assets/dolar.png" alt="logo-dolar">
+                <p class="currency" id="currency-name">Dólar Americano</p>
+                <p class="currency-value">US$ 0,00</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <h3>© 2026 by Robson Araujo - Página para fins de estudos</h3>
+        <a href="mailto:mamedio1@outlook.com">Envie um email</a>
+    </footer>
+
+    <script src="./script.js"></script>
+
+</body>
+
+</html>
