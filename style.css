@@ -23,16 +23,18 @@ h1 {
     font-size: 90px;
     text-align: center;
     text-shadow: 5px 5px 6px rgb(0, 0, 0);
-    box-shadow: #030303 0px 0px 10px;
+    box-shadow: #030303 5px 5px 10px;
     font-style: italic;
 }
 
 main {
-    width: 500px;
+    width: 600px;
     background: rgb(255, 255, 255);
-    border-radius: 20px;
+    border-radius: 30px;
     margin: 50px auto;
     padding: 44px 24px 23px;
+    box-shadow: 15px 15px 20px rgb(3, 3, 3);
+    
 }
 
 label {
@@ -54,11 +56,12 @@ select, input {
     font-size: 20px;
     color: #3f3e3e;
     cursor: pointer;
+    text-shadow: 3px 3px 6px rgba(255, 255, 255, 0.452);
 }
 
 button {
     background: #163300;
-    border: none;
+    border: none;  
     border-radius: 20px;
     color: #9fe870;
     text-shadow: 5px 5px 6px rgb(0, 0, 0);
@@ -68,6 +71,7 @@ button {
     font-weight: 900;
     cursor: pointer;
     margin-top: 24px;
+    box-shadow: 10px 10px 20px rgb(3, 3, 3);
 }
 
 

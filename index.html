@@ -20,31 +20,28 @@
     </header>
 
     <main>
-        <label for="from-currency">
+        <label>
             Converter <b>de</b>
         </label>
-        <select id="from-currency" name="from-currency" class="currency-select">
+        <select id="from-currency" name="from-currency">
             <option value="real">R$ - Real Brasileiro</option>
         </select>
 
-        <label for="to-currency">
+        <label>
             Converter <b>para</b>
         </label>
         <select id="to-currency" name="to-currency" class="currency-select">
             <option value="dolar">US$ - Dólar Americano</option>
             <option value="euro">€ - Euro</option>
+            <option value="libra">£ - Libra Esterlina</option>
+            <option value="bitcoin">BTC - Bitcoin</option>
+
         </select>
 
-        <label for="input-currency">
+        <label>
             Valor
         </label>
-        <input id="input-currency"
-            type="number"
-            class="input-currency"
-            placeholder="0.00"
-            min="0"
-            step="0.01"
-        >
+        <input id="input-currency" class="input-currency" placeholder="0.00">
 
         <button class="convert-button">Converter</button>
 
